@@ -1,0 +1,3 @@
+import React from 'react';
+
+export const BookSkullIcon: React.FC<{ className?: string }> = ({ className }) => (<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" className={className}><path d="M7 3.5a.5.5 0 01.5-.5h5a.5.5 0 010 1h-5a.5.5 0 01-.5-.5zM6 5.5a.5.5 0 00-.5.5v8a.5.5 0 00.5.5h8a.5.5 0 00.5-.5V6a.5.5 0 00-.5-.5h-2a.5.5 0 01-1 0h-2a.5.5 0 01-1 0H6z" /><path fillRule="evenodd" d="M2 5.5A2.5 2.5 0 014.5 3h11A2.5 2.5 0 0118 5.5v8A2.5 2.5 0 0115.5 16h-11A2.5 2.5 0 012 13.5v-8zm2.5-.5a1 1 0 00-1 1v8a1 1 0 001 1h11a1 1 0 001-1v-8a1 1 0 00-1-1h-11z" clipRule="evenodd" /><path d="M11.5 8a.5.5 0 00-1 0v1a.5.5 0 001 0V8zM9.5 8a.5.5 0 00-1 0v1a.5.5 0 001 0V8z" /><path d="M10 12a1 1 0 11-2 0 1 1 0 012 0z" /></svg>);

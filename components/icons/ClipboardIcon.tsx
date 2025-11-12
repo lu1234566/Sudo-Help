@@ -1,0 +1,3 @@
+import React from 'react';
+
+export const ClipboardIcon: React.FC<{ className?: string }> = ({ className }) => (<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className={className}><path fillRule="evenodd" d="M10.5 3A2.25 2.25 0 008.25 5.25v.543a.75.75 0 01-1.5 0V5.25A3.75 3.75 0 0110.5 1.5h3A3.75 3.75 0 0117.25 5.25v.543a.75.75 0 01-1.5 0V5.25A2.25 2.25 0 0013.5 3h-3zm-2.625 6c-.54 0-.975.435-.975.975v8.05c0 .54.435.975.975.975h8.05c.54 0 .975-.435.975-.975v-8.05c0-.54-.435-.975-.975-.975H7.875z" clipRule="evenodd" /><path d="M6.75 9.75A.75.75 0 017.5 9h8.05a.75.75 0 01.75.75v8.05a.75.75 0 01-.75.75H7.5a.75.75 0 01-.75-.75v-8.05z" /></svg>);
